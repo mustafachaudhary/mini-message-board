@@ -1,0 +1,23 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Message</title>
+  <link rel="stylesheet" href="/styles/new.css">
+  <link rel="icon" href="/favicon.svg">
+</head>
+<body>
+  <header>
+    <h1>Say Your Heart!</h1>
+  </header>
+  <div id='form-container'>
+    <form action="/new" method="POST">
+      <label for="text">Your Message</label>
+      <textarea name="text" required></textarea>
+      <label for="user">Your Name</label>
+      <input type="text" name="user" required>
+      <button type="submit">Post</button>
+    </form>
+  </div>
+</body>
+</html>

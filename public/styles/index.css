@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Balthazar&family=Dai+Banna+SIL:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=IM+Fell+Great+Primer:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    background:hotpink;
+}
+h1{
+    font-family: 'EB Garamond', sans-serif;
+    margin-left: 10vw;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    text-decoration: underline;
+    color:white;
+}
+#messages{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'IM Fell Great Primer', serif;
+    margin-left: 6vw;
+    margin-right: 6vw;
+}
+#message{
+    box-shadow: 8px 5px 19px -1px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    max-width: 430px;
+    margin-bottom: 10px;
+}
+#words{
+    font-size: 1.3em;
+    margin-bottom: 3px;
+}
+#by{
+    justify-self: end;
+    font-size: 1.1em;
+}
+#added{
+    font-size: .8em;
+}
+main{
+    display: flex;
+    flex-direction: column;
+}
+button {
+    background: none;
+    border: none;
+    font-family: 'IM Fell Great Primer', serif;
+    font-style: italic;
+    color: white;
+    text-decoration: underline;
+    font-size: 1.2em;
+    margin-top: 15px;
+    align-self: start;
+    margin-left: 20vw;
+    transform: scale(1);
+    transition: transform 0.3s ease-in;
+}
+button:hover {
+    transform: scale(1.08);
+    cursor: pointer;
+}
